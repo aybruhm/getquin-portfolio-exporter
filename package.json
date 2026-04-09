@@ -1,0 +1,23 @@
+{
+  "name": "getquin-portfolio-exporter",
+  "version": "1.0.0",
+  "description": "Monorepo for Getquin Portfolio Exporter tools",
+  "private": true,
+  "workspaces": [
+    "core",
+    "cli",
+    "extension"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "npm run clean --workspaces"
+  },
+  "keywords": ["getquin", "portfolio", "exporter", "csv"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  }
+}
