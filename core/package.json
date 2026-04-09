@@ -1,0 +1,40 @@
+{
+  "name": "@getquin/portfolio-exporter-core",
+  "version": "1.0.0",
+  "description": "Shared core library for transforming Getquin transaction data to CSV",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["getquin", "portfolio", "csv", "transformer"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "xlsx": "^0.18.5",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.5",
+    "@types/node": "^20.8.0",
+    "@types/papaparse": "^5.3.8",
+    "@typescript-eslint/eslint-plugin": "^6.7.5",
+    "@typescript-eslint/parser": "^6.7.5",
+    "eslint": "^8.51.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.2.2",
+    "@types/xlsx": "^0.0.36"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node"
+  },
+  "files": [
+    "dist"
+  ]
+}
