@@ -1,0 +1,55 @@
+{
+  "platform": "wealthfront",
+  "headers": [
+    {
+      "csvColumn": "Date",
+      "getquinPath": "timestamp",
+      "transform": ["toDate", "formatDate"]
+    },
+    {
+      "csvColumn": "Symbol",
+      "getquinPath": "instrument.ticker"
+    },
+    {
+      "csvColumn": "Security Name",
+      "getquinPath": "instrument.name"
+    },
+    {
+      "csvColumn": "Quantity",
+      "getquinPath": "units"
+    },
+    {
+      "csvColumn": "Price",
+      "getquinPath": "price"
+    },
+    {
+      "csvColumn": "Currency",
+      "getquinPath": "price_currency"
+    },
+    {
+      "csvColumn": "Transaction Type",
+      "getquinPath": "transaction_type",
+      "transform": "uppercase"
+    },
+    {
+      "csvColumn": "Total Value",
+      "compute": "units * price"
+    },
+    {
+      "csvColumn": "Fees",
+      "getquinPath": "costs"
+    },
+    {
+      "csvColumn": "Taxes",
+      "getquinPath": "taxes"
+    },
+    {
+      "csvColumn": "Description",
+      "getquinPath": "description"
+    },
+    {
+      "csvColumn": "ISIN",
+      "getquinPath": "isin"
+    }
+  ]
+}

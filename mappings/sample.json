@@ -1,0 +1,31 @@
+{
+  "platform": "sample",
+  "headers": [
+    {
+      "csvColumn": "Date",
+      "getquinPath": "timestamp",
+      "transform": ["toDate", "formatDate"]
+    },
+    {
+      "csvColumn": "Symbol",
+      "getquinPath": "instrument.ticker"
+    },
+    {
+      "csvColumn": "Quantity",
+      "getquinPath": "units"
+    },
+    {
+      "csvColumn": "Price",
+      "getquinPath": "price"
+    },
+    {
+      "csvColumn": "Type",
+      "getquinPath": "transaction_type",
+      "transform": "uppercase"
+    },
+    {
+      "csvColumn": "Total",
+      "compute": "units * price"
+    }
+  ]
+}

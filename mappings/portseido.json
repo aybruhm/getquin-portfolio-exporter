@@ -1,0 +1,35 @@
+{
+  "platform": "portseido",
+  "headers": [
+    {
+      "csvColumn": "Date",
+      "getquinPath": "timestamp",
+      "transform": ["toDate", "formatDate"]
+    },
+    {
+      "csvColumn": "Ticker",
+      "getquinPath": "instrument.ticker"
+    },
+    {
+      "csvColumn": "Action",
+      "getquinPath": "transaction_type",
+      "transform": "portseido_action"
+    },
+    {
+      "csvColumn": "Shares",
+      "getquinPath": "units"
+    },
+    {
+      "csvColumn": "Price",
+      "getquinPath": "price"
+    },
+    {
+      "csvColumn": "Currency",
+      "getquinPath": "price_currency"
+    },
+    {
+      "csvColumn": "Note",
+      "getquinPath": "description"
+    }
+  ]
+}

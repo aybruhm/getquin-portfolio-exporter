@@ -1,0 +1,51 @@
+{
+  "platform": "sharesight",
+  "headers": [
+    {
+      "csvColumn": "Transaction Date",
+      "getquinPath": "timestamp",
+      "transform": ["toDate", "formatDate"]
+    },
+    {
+      "csvColumn": "Ticker",
+      "getquinPath": "instrument.ticker"
+    },
+    {
+      "csvColumn": "Security Name",
+      "getquinPath": "instrument.name"
+    },
+    {
+      "csvColumn": "Quantity",
+      "getquinPath": "units"
+    },
+    {
+      "csvColumn": "Price",
+      "getquinPath": "price"
+    },
+    {
+      "csvColumn": "Currency",
+      "getquinPath": "price_currency"
+    },
+    {
+      "csvColumn": "Transaction Type",
+      "getquinPath": "transaction_type",
+      "transform": "uppercase"
+    },
+    {
+      "csvColumn": "Brokerage",
+      "getquinPath": "costs"
+    },
+    {
+      "csvColumn": "Tax",
+      "getquinPath": "taxes"
+    },
+    {
+      "csvColumn": "Notes",
+      "getquinPath": "description"
+    },
+    {
+      "csvColumn": "ISIN",
+      "getquinPath": "isin"
+    }
+  ]
+}
