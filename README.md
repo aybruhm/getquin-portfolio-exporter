@@ -2,6 +2,8 @@
 
 A toolkit that enables users to export their investment transaction history from Getquin and transform it into CSV or Excel formats compatible with any investment tracking platform (Portseido, Sharesight, Passfolio, Wealthfront, etc.).
 
+> ⚠️ **Note**: This project is a public attempt at "vibe coding" - rapid iterative development based on a personal private PRD context. While functional, it may contain design decisions, architectural choices, or incomplete features that reflect the experimental nature of its creation. Use at your own discretion and refer to the documentation for current implementation status.
+
 ## Overview
 
 Getquin Portfolio Exporter provides a command-line and UI tool to extract and transform your investment data:
